@@ -174,7 +174,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Real client manicure featuring glossy pink extensions, hand-painted pink blossoms, gold bead centers, and metallic 3D ribbon lines.",
-      image: "assets/instagram/ig-02.jpg",
+      image: "ig-02.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DhFXFQ8JcvR/"
     },
     {
@@ -185,7 +185,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Flexi Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Luminous pearl white velvet cat-eye base paired with raised 3D shell textures, blush French accents, and sculpted gold chrome swirls.",
-      image: "assets/instagram/ig-21.jpg",
+      image: "ig-21.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/Dfog7rvNYuA/"
     },
     {
@@ -196,7 +196,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Acrylic Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Custom almond extensions blending frosted sage-blue 9D cat-eye tips, molten silver 3D chrome, celestial starbursts, and crystal gems.",
-      image: "assets/instagram/ig-04.jpg",
+      image: "ig-04.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/Dg7k_aJPwUf/"
     },
     {
@@ -207,7 +207,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Deep berry wine French tips outlined in fine champagne glitter with iridescent star charms over sheer pink builder gel.",
-      image: "assets/instagram/ig-05.jpg",
+      image: "ig-05.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/Dg6hyO1tWpx/"
     },
     {
@@ -218,7 +218,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Acrylic Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Editorial warm-brown almond set featuring French animal-print tips, 3D gold microbead cuffs, and framed metallic chrome accents.",
-      image: "assets/instagram/ig-18.jpg",
+      image: "ig-18.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DfureiXzaUW/"
     },
     {
@@ -229,7 +229,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Overlay",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Rich garnet-red magnetic 9D cat-eye polish catching shifting light from every angle with delicate silver sparkle accents.",
-      image: "assets/instagram/ig-20.jpg",
+      image: "ig-20.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/Dfr5QT6zJoe/"
     },
     {
@@ -240,7 +240,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Polish",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Soft milky-pink gel nails accented with multi-dimensional holographic silver glitter cascading gently from the cuticle.",
-      image: "assets/instagram/ig-10.jpg",
+      image: "ig-10.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DgtuJXWBjMS/"
     },
     {
@@ -251,7 +251,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Flexi Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Clean glossy nude-pink almond set blended smoothly into rose-coral micro-glitter tips for effortless everyday sparkle.",
-      image: "assets/instagram/ig-11.jpg",
+      image: "ig-11.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DgfkLf2zfq8/"
     },
     {
@@ -262,7 +262,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Polish",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Vibrant berry-rose gel polish on natural nails elevated with crisp gold glitter cuticle framing and dainty crystal placement.",
-      image: "assets/instagram/ig-13.jpg",
+      image: "ig-13.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DgVHhorTzIq/"
     },
     {
@@ -273,7 +273,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Overlay",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Delicate sheer blush overlay with soft champagne-gold glitter tips — a client favorite for engagements and festive wear.",
-      image: "assets/instagram/ig-15.jpg",
+      image: "ig-15.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DgFXekGBn1o/"
     },
     {
@@ -284,7 +284,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Acrylic Overlay",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Clean glossy white gel overlay on natural short-squoval nails accented by hand-sculpted glossy pink floral petals.",
-      image: "assets/instagram/ig-16.jpg",
+      image: "ig-16.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/Df_m2QWsJg1/"
     },
     {
@@ -295,7 +295,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Gel Extensions",
       dateLabel: "Original Studio Work · @nail___bar_",
       description: "Neutral champagne-taupe magnetic velvet cat-eye extensions finished with iridescent stone cuffs and fine silver tip shimmer.",
-      image: "assets/instagram/ig-23.jpg",
+      image: "ig-23.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/p/DfmxUuxz3zw/"
     },
     {
@@ -306,7 +306,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Custom Nail Art / Add-On",
       dateLabel: "Collab with @_pooja_g_gowda_ · @nail___bar_",
       description: "Inside our signature pink-arched & blossom-walled studio in Mahalakshmipura welcoming clients and celebrity collaborations.",
-      image: "assets/instagram/ig-03.jpg",
+      image: "ig-03.jpg",
       postUrl: "https://www.instagram.com/_pooja_g_gowda_/reel/DhDPkG5ytDe/"
     },
     {
@@ -317,7 +317,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "Flexi Extensions",
       dateLabel: "Studio Session · @nail___bar_",
       description: "One-on-one shaping, cuticle care, and extension fitting at NAIL BAR Studio where over 3,000+ client services have been completed.",
-      image: "assets/instagram/ig-08.jpg",
+      image: "ig-08.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/reel/DgvTl4jBqa9/"
     },
     {
@@ -328,7 +328,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "15-Day Basic to Advance Nail Technician Course",
       dateLabel: "25+ Batches Trained · @nail___bar_",
       description: "Pavithra Manjunath demonstrating product knowledge and nail art techniques in front of our pink bougainvillea studio wall.",
-      image: "assets/instagram/ig-06.jpg",
+      image: "ig-06.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/reel/DgzmLCwOFOa/"
     },
     {
@@ -339,7 +339,7 @@ window.NAILBAR_DATA = {
       serviceMatch: "15-Day Basic to Advance Nail Technician Course",
       dateLabel: "Batch Mentoring · @nail___bar_",
       description: "Close step-by-step coaching during our 15-day Basic to Advance Nail Technician Course empowering women into nail careers.",
-      image: "assets/instagram/ig-07.jpg",
+      image: "ig-07.jpg",
       postUrl: "https://www.instagram.com/nail___bar_/reel/DgxemERvOG4/"
     }
   ]
